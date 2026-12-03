@@ -340,7 +340,7 @@ st.markdown(
 st.markdown(
     """
     <div class="warning-box">
-        <b>DATA SIMULASI.</b> Transaksi pembelian, pemakaian, stok,
+        Transaksi pembelian, pemakaian, stok,
         stockout, dan kedaluwarsa pada file Excel merupakan data dummy
         untuk keperluan model. Data ini bukan catatan aktual UMKM Tiriz.
         Kapasitas 70 L dan batas anggaran Rp1.000.000 merupakan asumsi
